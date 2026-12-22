@@ -1,63 +1,76 @@
 # Focus Tap Privacy Policy
 
-**Public-facing publisher/operator:** CCMF Interactive (an unregistered public-facing name)
+**Game published by:** Onnique Studios. **Support:** CCMF, [ccmfllc1926@gmail.com](mailto:ccmfllc1926@gmail.com)
 
-**Privacy and support contact:** [ccmfllc1926@gmail.com](mailto:ccmfllc1926@gmail.com)
+**Effective date:** December 22, 2026
 
-**Last revised:** November 7, 2026
+This policy covers the Focus Tap app for Android. You can play without an account. Focus Tap is a
+general-audience game and is not directed to children.
 
-**Scope:** Focus Tap Beta 0.2.0, Android package `com.aethrion.focustap`.
+## What stays on your phone
 
-## Scope
+Focus Tap keeps a save in the app's private storage: a random player ID, the name and picture you
+choose, scores, levels, stars, rewards, coins, helpers, lives, settings and which purchases Google Play
+reports. Without Google sign-in, we do not receive this save.
 
-This policy covers Focus Tap, Android package `com.aethrion.focustap`. The game does not require a Focus Tap account. It provides local gameplay across 12 worlds, Daily and Rush modes, seasonal adventures and a personal Event Vault. Worlds 1–2 are free; Full Game Unlock opens Worlds 3–12 and eligible event Stages 2–3 after prior-stage completion. Active event Stage 1, previews and personal Vault history are free. These access rules do not mean that premium purchase or advertising SDKs are absent from the app.
+## If you sign in with Google
 
-## Data stored on your device
+Sign-in is optional. It turns on cloud saves and friend challenges. We use Google Firebase, with the
+game database stored in the United States.
 
-The app stores a save in its private device storage: a randomly generated local player ID; your selected name/avatar; gameplay, worlds, scores, stars, collections, event stages/history, achievements and rewards; coins, helpers and lives; purchase entitlements and a purchase-reward ledger; and preferences such as music, sound, vibration, reduced motion and reminders. A local analytics preference may also be stored.
+- **Your account:** Firebase receives your Google account's email address, name, profile picture link and
+  an account ID. We use them to sign you in and show you which account is connected.
+- **Cloud save:** a copy of your game progress, coins and helpers, linked to your account ID. Only you can
+  open it in the game.
+- **Friend challenges:** the round you chose, your player name, your number of tries, your best score and
+  the times you joined or created a challenge.
 
-For purchase duplicate protection, the ledger stores a shortened SHA-256-derived purchase-token key. Raw purchase tokens are handled temporarily for purchase processing, acknowledgement and consumption, rather than saved in the gameplay save. A derived token key is still purchase-related data; it is not a promise of anonymity.
+We do not sell this information or use it for ads.
 
-This version does not send the local save to a Focus Tap server, create a Focus Tap cloud account, submit online leaderboard scores, or enable a separate Focus Tap analytics or crash-reporting provider. This statement does not cover the Google SDK communications described below. An in-app analytics preference does not disable those separate SDK communications.
+## What friends can see
 
-## Google Play Billing
+Anyone with a challenge code can open the challenge and join it. People who join see your player name,
+tries used and best score. They do not see your email or Google name. Choose a player name that does not
+reveal who you are. The invitation itself contains only the round and the code. It goes only to the app and
+people you choose.
 
-The app includes Google Play Billing Library 9.1.0. It connects to Google Play and checks available products and ownership at startup and when its billing connection is established again. You do not have to open the Shop for these checks to occur.
+## Ads
 
-Products include Full Game Unlock, Starter Bundle, four coin packs and the Magic Objects Avatar Pack. Google Play processes payments under its own terms and policies. The app receives product, purchase-state and purchase-token information needed to grant rewards, acknowledge purchases, consume repeatable coin-pack purchases and restore eligible ownership. The app does not receive your card or bank-account details or send purchase tokens to a Focus Tap backend.
+Free players may see ads between Campaign levels. Some versions also offer a video you can choose to watch
+for a reward. Full Game owners do not see ads.
 
-Billing SDK code also supports operational diagnostic reporting to Google through Google's data transport service. Technical information relating to the app, device, billing operations and errors may be processed for service operation, reliability and fraud prevention. This app has no separate switch for Billing SDK diagnostics. Google controls its own purchase and diagnostic retention.
+Ads come from Google AdMob. Google may collect your advertising ID, IP address, device information, approximate
+location based on IP address, and how you interact with ads. It uses these to show and measure ads and to prevent
+fraud. See [how Google uses information from apps](https://policies.google.com/technologies/partner-sites).
+Where the law requires it, Google's consent message appears first. You can reset or delete your advertising ID in
+Android settings.
 
-## Google consent and advertising SDKs
+## Purchases
 
-This version includes Google Mobile Ads SDK 25.5.0 and User Messaging Platform (UMP) 4.0.0. Its ordinary release gameplay disables both rewarded and interstitial ad requests; purchasing Full Game is not required to avoid forced gameplay ads in this build. This does not disable SDK startup communication.
+Google Play handles payments. We never see your card details. Google Play tells the game which products you own.
 
-At startup the app asks UMP to update consent information. UMP's network request can include app/package and SDK versions, device model/Android version, language, screen information and stored consent-related values. Google also receives the connection's IP address. UMP may show a privacy message when required. The app can initialize Mobile Ads when UMP says ads may be requested, even though this build's gameplay ad requests remain disabled.
+## Reminders and sharing
 
-Google's Mobile Ads disclosure describes automatic processing of IP address, app interactions, diagnostic information and device/account identifiers, including advertising ID and app-set ID, for advertising, analytics and fraud prevention. IP address can support approximate location. The exact values and processing depend on SDK execution, consent, device settings and availability; a manifest permission alone does not establish that a particular identifier was sent. Google is a third-party recipient of SDK data and its use is governed by its policies. This app does not supply the local player name or save as advertising targeting data.
+Reminders are optional and are made on your phone. When you share a score, the game makes a picture on your
+phone and opens Android's share menu. Nothing is sent until you choose an app and send it.
 
-When Google requires a privacy-options entry point, use **Settings → Privacy choices** to review available choices. Resetting or deleting the advertising ID in Android settings affects that identifier, not every SDK communication. Offline play remains available; network-dependent services may be unavailable. Google's disclosures: [Mobile Ads data handling](https://developers.google.com/admob/android/privacy/play-data-disclosure), [Google Privacy Policy](https://policies.google.com/privacy).
+## How long data is kept, and how to delete it
 
-## Optional reminders and sharing
+- **On your phone:** until you uninstall the app or clear its data.
+- **Cloud save and challenges:** until you delete your account. Ended challenges are not removed automatically.
+- **To delete your account:** in the game, open **Settings > Account & Cloud Save > Delete cloud account**. This removes
+  your cloud save, your name and scores in challenges, and your sign-in record with us.
+- **Without the app:** see [Delete your Focus Tap account](delete-account.html), or email ccmfllc1926@gmail.com from the Google account you used, with the subject
+  "Delete my Focus Tap account".
 
-Reminders are scheduled locally using Android alarms and notifications for the daily gift, full lives and streak. On Android 13 or later, displaying notifications requires your permission. Turn reminders off in Settings or use Android notification controls. Reminder scheduling does not upload your save to a Focus Tap server.
+Deleting your account does not delete the save on your phone, your Google account, or the purchase and ad records
+Google keeps.
 
-When you choose Share, the app creates a result image locally, copies it to its private cache and opens Android's share sheet. It grants the app you select access to the shared image/text. Focus Tap does not automatically post it. The receiving app handles anything you choose to send under its own policies.
+## Security
 
-## Permissions and platform components
+Information sent to Firebase is encrypted on the way. Database rules limit each player to their own save and to the
+challenges they hold a code for. No system is completely free of risk.
 
-Internet/network access supports Google services. Billing permission supports purchases; vibration supports optional tap feedback; notification permission supports reminders. The merged SDK manifest also includes advertising ID, Android AdServices ID/attribution/topics, wake-lock and foreground-service permissions. These allow platform/SDK functions and do not establish that every capability is exercised. The app does not declare camera, microphone, contacts, phone/SMS, precise/coarse device-location, or broad storage/media-reading permissions. IP-derived approximate location is distinct from device-location permission.
+## Changes and contact
 
-## Retention and deletion
-
-The save remains on the device between sessions. Clearing Android app data removes local progress and rewards; uninstalling normally removes app-private data. Updates normally preserve local data. There is no Focus Tap cloud backup. Consumed coins, spent helpers, local rewards and local progress are not promised to return after data loss; eligible non-consumable ownership can be re-queried from Google Play.
-
-Google keeps its own purchase, SDK and consent records under its policies. Clearing Focus Tap data does not delete those records. We do not promise a specific Google retention period or a deletion service for Google's records. Contact **ccmfllc1926@gmail.com** with questions about our handling; use Google's controls and policies for Google-held information.
-
-## Security and audience
-
-Google SDK services use encrypted network transport. Local app-private storage and platform safeguards reduce risk but do not guarantee security. Focus Tap is intended for a general audience and is not specifically directed to children. It is not represented as enrolled in Google's Families program. Any future change to the audience, providers or data handling requires review of this policy.
-
-## Contact and changes
-
-This policy is provided under the public-facing publisher/operator name **CCMF Interactive**. The name is currently unregistered; no incorporated or registered-entity status is claimed. Privacy and support questions: **ccmfllc1926@gmail.com**. We will update this policy and its effective date when practices change.
+We will update this page when the game's data practices change. Questions: **ccmfllc1926@gmail.com**
