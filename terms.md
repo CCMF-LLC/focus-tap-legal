@@ -1,61 +1,88 @@
 # Focus Tap Terms of Service
 
-**Public-facing publisher/operator:** CCMF Interactive (an unregistered public-facing name)
+**Public brand:** Onnique Studios
+**Operator:** Onnique Studios, operated by a sole proprietor in Jamaica
+**Governing law:** Jamaica, subject to applicable mandatory consumer rights
+**Contact:** ccmfllc1926@gmail.com
+**Effective date:** December 23, 2026
 
-**Privacy and support contact:** [ccmfllc1926@gmail.com](mailto:ccmfllc1926@gmail.com)
+## 1. Accepting these Terms
 
-**Last revised:** November 7, 2026
+These Terms govern use of Focus Tap, a mobile game published under the
+Onnique Studios brand. By installing or using Focus Tap, you agree to use it
+lawfully and respectfully. If you do not agree, do not use the app. Nothing in
+these Terms removes a right that applicable law does not allow to be removed.
 
-**Scope:** Focus Tap Beta 0.2.0, Android package `com.aethrion.focustap`.
+## 2. License and intellectual property
 
-## Using Focus Tap
+Subject to these Terms and applicable app-store rules, Onnique Studios grants
+a personal, limited, non-exclusive, non-transferable license to install and
+use Focus Tap for personal entertainment on a supported device. Focus Tap,
+its software, artwork, audio, text, branding, layouts, and other materials are
+owned by or licensed to Onnique Studios and are protected by applicable
+intellectual-property laws. No ownership is transferred to the player.
 
-These Terms apply to Focus Tap, Android package `com.aethrion.focustap`, provided under the public-facing publisher/operator name **CCMF Interactive**. Use the game lawfully and respect others' rights. Nothing here removes rights that applicable law does not permit us to exclude.
+You must not copy, sell, lease, sublicense, reverse engineer where prohibited
+by law, bypass access controls, exploit defects, use automation to interfere
+with play, or misuse the app or its services.
 
-Subject to applicable law and store rules, we grant a personal, limited, non-exclusive, non-transferable permission to use the game for entertainment. The game and its artwork, music, sounds, text and code are owned by or licensed to their respective rights holders. You receive no ownership of those assets. Do not unlawfully copy/distribute them, circumvent purchase controls, or exploit defects to obtain paid content. Restrictions on reverse engineering apply only to the extent permitted by law.
+## 3. Progress, accounts and friend challenges
 
-## Free content and Full Game Unlock
+You can play without an account. Progress is then kept only on your device and may be lost if you
+clear the app's data or uninstall it. You may sign in with Google to use cloud saves and friend
+challenges. We cannot promise that every save can be recovered.
 
-Focus Tap is free to download. Worlds 1–2 are free. Full Game Unlock opens Worlds 3–12, unlimited lives, free +5 seconds after a loss, and eligible Stages 2–3 of seasonal adventures after completion of the preceding stages. The unlock grants 200 bonus coins on its first recorded grant. Existing and restored Full Game owners receive the same premium event access; there is no separate event pass.
+Friend challenges are for fun. Scores come from players' devices and are not verified. They give no
+coins, prizes or anything of value. People in a challenge can see each other's player names and
+scores, so choose a name that is suitable for everyone and does not identify you. We may remove
+challenges or accounts that are used to abuse others or disrupt the service.
 
-Active seasonal Stage 1, previews and your personal Event Vault history are free. Premium access does not bypass event dates, stage prerequisites or replay restrictions, and Vault history does not guarantee replay of expired adventures. Content and event calendars may change, subject to applicable consumer rights.
+## 4. Free and paid content
 
-## Other in-app products
+Focus Tap is free to download. Worlds 1 and 2 are free. All other worlds, including worlds added in later updates, need the optional
+Full Game purchase, which includes them at no extra cost. Free players may see ads. Seasonal events are free to enter, but some event stages need the
+Full Game. Content, schedules and rewards may change.
 
-Purchases are one-time Google Play in-app products, not subscriptions:
+## 5. Purchases
 
-| Product | Contents |
-| --- | --- |
-| Starter Bundle (`starter_bundle`) | 600 coins, two of each helper (Slow Time, Freeze, +5 seconds), and Gold Frame |
-| Coin packs (`coins_300`, `coins_700`, `coins_2000`, `coins_4500`) | The named quantity of coins; repeatable consumable purchases |
-| Magic Objects Avatar Pack (`avatar_pack_magic`) | Compass, lantern, moon charm and lucky clover avatars |
+The Full Game is a one-time purchase, not a subscription. Other optional items may be offered in the
+Shop. Google Play handles payment, taxes, purchase records and refunds. If a purchase is refunded or
+revoked, the content it unlocked may be locked again. You can restore the Full Game in the Shop with
+the same Google Play account.
 
-Full Game Unlock (`full_game_unlock`), Starter Bundle and the avatar pack are non-consumable products. Prices and purchase availability are shown through Google Play for your region. Purchase products only through the store purchase flow.
+Nothing in these Terms limits refund, withdrawal or consumer rights that apply under law or Google
+Play policy.
 
-Coins and helpers are digital game items, have no cash-redemption value and cannot be transferred between players through this app. The app records grants locally and uses a derived purchase-token ledger to reduce duplicate grants before acknowledging or consuming purchases. This is not a cloud backup or an assurance that local consumables survive loss of app data.
+## 6. Availability, updates, and changes
 
-## Payments, restore and refunds
+Focus Tap may be updated, suspended, changed, or discontinued in whole or in
+part for maintenance, security, technical, product, or legal reasons. The app
+may depend on Android, Google Play, or other platform services. Onnique Studios
+does not promise uninterrupted availability, compatibility with every device,
+or permanent availability of any event, feature, or service.
 
-Google Play handles payment methods, transaction records and its refund processes. Focus Tap does not receive your card or bank-account details. Pending purchases must complete before paid benefits are granted. Eligible non-consumable ownership can be checked using Restore purchase in Settings or the Shop. Google ownership checks may revoke an unlock when Google no longer reports it owned.
+These Terms may be updated as the product or legal requirements change. The
+effective date above will be updated when these Terms are published or
+revised. Continued use after an update means the updated Terms apply to the
+extent permitted by law.
 
-Consumed coin packs, spent currency/helpers, local progression and other local grants are not promised to be restored after app-data deletion, uninstall or device change. If a purchased item is missing, contact **ccmfllc1926@gmail.com** and use Google's purchase-support/refund controls as applicable. Nothing in these Terms overrides mandatory refund, withdrawal or consumer rights.
+## 7. Disclaimers and responsibility
 
-## Ads and Google SDKs
+Focus Tap is provided on an availability basis to the extent permitted by
+applicable law. Onnique Studios will not disclaim or limit a responsibility
+that cannot lawfully be disclaimed or limited. Players remain responsible for
+using the app safely and complying with applicable laws and platform rules.
 
-The ordinary 0.2.0 release does not request rewarded or interstitial gameplay ads. It includes Google consent and advertising SDKs, and consent-status updates and permitted SDK initialization can still occur at startup. Future ad activation is not promised as part of this purchase or build. Our Privacy Policy explains SDK processing and available privacy choices. Full Game ownership is not a promise to prevent all billing, consent or SDK communication.
+## 8. Governing law
 
-## Reminders, sharing and local data
+These Terms are governed by the laws of Jamaica, subject to applicable
+mandatory consumer protections and other rights that cannot lawfully be
+excluded. Any required dispute process or forum must also respect those
+mandatory rights.
 
-Reminders are optional local notifications and can be disabled. Sharing is optional through Android's share sheet; you choose whether and where to send a result image. The app does not automatically publish results.
+## 9. Contact
 
-The game does not require a Focus Tap account or provide a Focus Tap cloud save in this version. Local saves normally survive updates but may be lost if app data is cleared, the app is removed, or the device fails. Google Play purchase ownership is separate from the local save. Consult the Privacy Policy for data and SDK details.
+Questions, support requests, and purchase-related support questions may be
+sent to:
 
-## Availability and responsibility
-
-The app depends on Android and, for purchases and consent services, Google's services. We do not guarantee uninterrupted service, permanent event availability, or compatibility with every device. Changes, suspension or discontinuation remain subject to applicable law and consumer rights. Use the game safely. No disclaimer in these Terms limits liability or a remedy that cannot legally be excluded.
-
-## Changes, law and contact
-
-These Terms may be revised when the game or applicable requirements change, with an updated effective date and notice where required. These Terms are governed by the laws of Jamaica, subject to any mandatory consumer protections that apply to you.
-
-Public-facing publisher/operator: **CCMF Interactive**, currently an unregistered name. No incorporated or registered-entity status is claimed. Questions and purchase support: **ccmfllc1926@gmail.com**.
+**ccmfllc1926@gmail.com**
